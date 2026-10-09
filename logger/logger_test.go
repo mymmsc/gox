@@ -5,11 +5,11 @@ import (
 	"runtime"
 	"testing"
 	"time"
+	"uuid"
 
 	"github.com/quant1x/gox/api"
 	"github.com/quant1x/gox/logger/gls"
 	"github.com/quant1x/gox/logger/mdc"
-	"github.com/quant1x/pkg/uuid"
 )
 
 func TestGoId(t *testing.T) {
