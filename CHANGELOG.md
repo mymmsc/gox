@@ -3,6 +3,11 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.27.1] - 2026-10-10
+### Changed
+- 新增yaml+default功能
+- release version 1.27.1
+
 ## [1.27.0] - 2026-10-09
 ### Changed
 - 调整go版本到1.27.1
@@ -1581,7 +1586,8 @@ All notable changes to this project will be documented in this file.
 - fix codecov
 
 
-[Unreleased]: https://gitee.com/quant1x/gox/compare/v1.27.0...HEAD
+[Unreleased]: https://gitee.com/quant1x/gox/compare/v1.27.1...HEAD
+[1.27.1]: https://gitee.com/quant1x/gox/compare/v1.27.0...v1.27.1
 [1.27.0]: https://gitee.com/quant1x/gox/compare/v1.26.0...v1.27.0
 [1.26.0]: https://gitee.com/quant1x/gox/compare/v1.25.2...v1.26.0
 [1.25.2]: https://gitee.com/quant1x/gox/compare/v1.25.1...v1.25.2
